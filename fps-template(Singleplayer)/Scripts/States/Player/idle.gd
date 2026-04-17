@@ -9,6 +9,8 @@ func physics_update(delta: float) -> void:
 	
 	player.stop_player(delta)
 
+	if Input.is_action_pressed("action_1") && player.climbing_movement.check_can_climb():
+		finished.emit(CLIMBING)
 	if not player.is_on_floor():
 		finished.emit(FALLING)
 	elif Input.is_action_just_pressed("jump") or (player.player_res.auto_bhop and Input.is_action_pressed("jump")):

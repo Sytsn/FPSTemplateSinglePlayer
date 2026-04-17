@@ -6,6 +6,7 @@ const SPRINTING = "Sprinting"
 const JUMPING = "Jumping"
 const FALLING = "Falling"
 const SLIDING = "Sliding"
+const CLIMBING = "Climbing"
 
 var player: Player
 

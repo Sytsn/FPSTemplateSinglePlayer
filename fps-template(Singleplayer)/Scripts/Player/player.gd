@@ -10,6 +10,14 @@ class_name Player extends CharacterBody3D
 @export var crouch_shape_cast: ShapeCast3D
 @export var health_res: HealthRes
 
+@export_category("Climbing Rays")
+@export var climb_ray: RayCast3D
+@export var climb_position_ray: RayCast3D
+
+
+@export_category("Movement")
+@export var climbing_movement: ClimbingMovement
+
 var health: Health
 var is_paused = false
 var is_crouching = false

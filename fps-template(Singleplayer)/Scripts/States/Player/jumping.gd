@@ -7,5 +7,7 @@ func enter(previous_state_path: String, data := {}) -> void:
 func physics_update(delta: float) -> void:
 	if !player.is_multiplayer_authority() && player.is_multiplayer: return
 
+	if Input.is_action_pressed("action_1") && player.climbing_movement.check_can_climb():
+		finished.emit(CLIMBING)
 	if player.velocity.y >= 0:
 		finished.emit(FALLING)
